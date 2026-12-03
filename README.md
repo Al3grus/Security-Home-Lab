@@ -1,1 +1,1 @@
-A security home lab built from scratch, one setup at a time: OPNsense firewall, segmented VLANs, an IDS sensor, Wazuh SIEM, MISP and case management. Each step has its own blog post so you can build it at home, with OPSEC in mind throughout.
+A security home lab built from scratch, one setup at a time: OPNsense firewall, segmented VLANs, an IDS sensor, Wazuh SIEM, MISP and case management. Each step will have its own blog post so you can build it at home.
